@@ -1,0 +1,21 @@
+* {
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+#main-title {
+  font-family: 'Poppins', sans-serif;
+  text-decoration: underline;
+  text-align: center;
+  line-height: 1.5;
+  color: darkblue;
+}
+
+.intro-paragraph {
+  font-style: italic;
+}
+
+.color-box p {
+  text-shadow: 2px 2px rgba(0, 0, 0, 0.3);
+}
